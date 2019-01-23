@@ -11,5 +11,3 @@ A|B|C
 
 ![logo4](https://www.pexels.com/photo/nature-red-love-romantic-67636/)
 
-
-![sfs](https://github.com/ash1526/Example/issues/1#issue-402059736)
